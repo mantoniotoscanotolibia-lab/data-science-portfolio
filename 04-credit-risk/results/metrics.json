@@ -1,0 +1,25 @@
+{
+  "data": "Synthetic borrower data (seed 42), not genuine defaults",
+  "original_toy_sample_n": 28,
+  "original_toy_optimal_loglik": 0.0,
+  "train_n": 1680,
+  "test_n": 720,
+  "metrics": {
+    "dp_isotonic": {
+      "auc": 0.8932726629849137,
+      "brier": 0.12059931872458537,
+      "log_loss": 0.38073458890955564
+    },
+    "logistic": {
+      "auc": 0.9070539803340516,
+      "brier": 0.11636763346701424,
+      "log_loss": 0.36791120575300246
+    },
+    "base_rate": {
+      "auc": 0.5,
+      "brier": 0.22913678665910808,
+      "log_loss": 0.6508202216998774
+    }
+  },
+  "train_unconstrained_dp_loglik": -630.9899224372205
+}

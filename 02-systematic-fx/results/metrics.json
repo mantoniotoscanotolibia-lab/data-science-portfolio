@@ -1,0 +1,14 @@
+{
+  "data": "Synthetic demonstration (seed 72); not real FX",
+  "observations": 316,
+  "accuracy": {
+    "baseline": 0.5031645569620253,
+    "logistic": 0.49683544303797467,
+    "forest": 0.4778481012658228
+  },
+  "logistic_brier": 0.26215319399110004,
+  "round_trip_cost_bps_per_side": 2,
+  "net_cumulative_return": -0.06233486160194068,
+  "max_drawdown": -0.14966572238996967,
+  "trades": 216
+}

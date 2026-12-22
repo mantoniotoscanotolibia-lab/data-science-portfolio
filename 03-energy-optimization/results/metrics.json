@@ -1,0 +1,11 @@
+{
+  "data": "Original 48 monthly sample; source and units unverified",
+  "holdout_months": 24,
+  "mae": {
+    "seasonal_trend": 0.20341276089787916,
+    "last": 0.3416666666666666,
+    "seasonal_naive": 0.5666666666666668
+  },
+  "storage_scenario_value": 195.0,
+  "storage_assumptions": "Known 6-period scenario, 1000 capacity, 500 per period rates, 0.01 holding per unit per period, 0.02 per unit transaction, zero initial/terminal inventory and discount"
+}
